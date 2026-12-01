@@ -16,6 +16,7 @@ services:
 
 
   web:
+    image: ghcr.io/d1pp8/t-book:latest
     build:
       context: .
     container_name: tbook_web
