@@ -1,4 +1,5 @@
 # T-Book — Property Booking Platform
+[![Tests](https://github.com/d1pp8/T-Book/actions/workflows/ci.yml/badge.svg)](https://github.com/d1pp8/T-Book/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Django](https://img.shields.io/badge/Django-6.0-green)
 ![DRF](https://img.shields.io/badge/DRF-3.17-red)
